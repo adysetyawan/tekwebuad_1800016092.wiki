@@ -16,7 +16,10 @@
 - ekosistem sistem operasi pada perangkat Anda
 
 
+![windows](https://user-images.githubusercontent.com/62324153/76931797-09a48880-691c-11ea-944e-932dc8c2be4f.png)
+
 - langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda.
+
 
 
 - Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
