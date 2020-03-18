@@ -1,6 +1,10 @@
 Nama:Ady Setyawan
+
+
 NIM:1800016092
-Kelas:D
+
+
+Kelas Praktikum:  D
 
 
 
