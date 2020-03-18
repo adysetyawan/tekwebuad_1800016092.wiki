@@ -21,6 +21,15 @@
 - langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda.
 
 
+1. Download Node.JS Installer pada website fresminya langsung https://nodejs.org/download/
+
+2. Jalankan file msi yang sudah didownload.
+
+3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
+
+4. Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
+
+
 
 - Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
 
