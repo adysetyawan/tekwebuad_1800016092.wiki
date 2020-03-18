@@ -42,3 +42,7 @@
 
 ![OP](https://user-images.githubusercontent.com/62324153/76932442-7d936080-691d-11ea-9dbf-acdf8d61f124.png)
 
+
+
+![cmd](https://user-images.githubusercontent.com/62324153/76932499-a4ea2d80-691d-11ea-8da7-06755636f254.png)
+
